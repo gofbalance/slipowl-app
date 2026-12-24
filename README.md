@@ -9,4 +9,4 @@ This page holds the finished SlipOwl app for Android phones.
 
 From version 2.1 on, the app updates itself: Settings, About SlipOwl, Check for updates.
 
-SlipOwl also works in a browser at https://slipowl.web.app
+SlipOwl also works in a browser at https://slipowl.millionorbs.app
