@@ -2,7 +2,7 @@
 
 This page holds the finished SlipOwl app for Android phones.
 
-[Download SlipOwl 2.1](https://raw.githubusercontent.com/gofbalance/slipowl-app/main/SlipOwl-2.1.apk)
+[Download SlipOwl 2.2](https://raw.githubusercontent.com/gofbalance/slipowl-app/main/SlipOwl-2.2.apk)
 
 1. Open the link on the phone and open the downloaded file.
 2. If Android asks, allow installing from this source, then press Install.
